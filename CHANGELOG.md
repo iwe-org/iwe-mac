@@ -1,6 +1,6 @@
 # iWe for Mac Changelog
 
-## 1.25.0 - 2026-12-13
+## 1.25.1 - 2026-12-13
 
 This release adds Modern, a keymap that puts the cursor on whole blocks and drives it with the arrows and ⌘ shortcuts instead of letter commands, and makes it the starting point for new installs. iWe also takes much better care of your notes: it never removes or overwrites a file nothing asked it to change, sends deleted notes to the Trash, and asks before treating a mass disappearance as deletions. Undo now steps back one real change at a time, and edits made while a save, a reload or the agent is writing are kept.
 
