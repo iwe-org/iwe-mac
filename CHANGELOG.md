@@ -1,5 +1,19 @@
 # iWe for Mac Changelog
 
+## 1.25.0 - 2026-12-13
+
+This release adds Modern, a keymap that puts the cursor on whole blocks and drives it with the arrows and ⌘ shortcuts instead of letter commands, and makes it the starting point for new installs. iWe also takes much better care of your notes: it never removes or overwrites a file nothing asked it to change, sends deleted notes to the Trash, and asks before treating a mass disappearance as deletions. Undo now steps back one real change at a time, and edits made while a save, a reload or the agent is writing are kept.
+
+**Modern, the block cursor without the letter commands.** Until now you chose between Classic, which keeps a caret in the text and changes structure by selecting whole blocks, and Vim keys, which rests on a block cursor but drives it with letter commands. Modern gives you that block cursor with arrows and ⌘ shortcuts: ↑ and ↓ move from block to block, ← and → step onto the words, ⇧ with an arrow selects, Enter starts typing and Esc steps back out. Letters never run a command, so a sentence typed on the cursor changes nothing, and the shortcuts bar tells you to press Enter to type. A note is rearranged from the cursor, with no text to select first: ⌘D duplicates a block, ⇧⌘↑ and ⇧⌘↓ move it, `/` turns it into a heading, a list item, a task or a quote, and ⌥↑ grows the selection to the whole section under a heading. New installs start in Modern and existing installs keep the keymap they have; change it in Settings ▸ General ▸ Editing.
+
+**Your notes are safer.** iWe never removes or overwrites a note file that you did not delete or change, and a file edited in another app is kept, with your edit in the note's history. A note you delete goes to the Trash, so Finder can put it back. When many notes vanish from the folder at once, iWe asks whether to restore them instead of recording them as deleted, and only one copy of iWe opens a workspace at a time.
+
+**Undo you can trust.** Each Undo reverts one real change: no empty steps, a word or a line at a time in code blocks and table cells, and a paste as its own step. Text you type while a save, an outside change or the agent's edit is under way is no longer replaced, and undo keeps working through many rounds while auto-save runs.
+
+**Get around from the keyboard.** View ▸ Back and Forward (⌘[ and ⌘]) step through the window's history, Focus Sidebar and Focus Editor move the keyboard between them, ⌘' and ⇧⌘' jump between comments, and ⌥← and ⌥→ step by word. Commands on digits and punctuation follow your keyboard layout, so they work on AZERTY, QWERTZ and others.
+
+**Edit links and see property changes.** ⌘L on a web link opens a small editor for its text and address, with no markdown in sight. A change to a note's properties shows in the diff with its old and new value, so a commit that only changed properties is no longer hidden from the history.
+
 ## 1.24.0 - 2026-11-24
 
 In this release a heading shows its level while you edit it and changes size in one smooth motion, What's New picks up corrections without an update, and HTML pages can no longer reach the network behind your back.
