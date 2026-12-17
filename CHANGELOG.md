@@ -1,5 +1,15 @@
 # iWe for Mac Changelog
 
+## 1.26.0 - 2026-12-17
+
+In this release footnotes are kept and drawn, a note keeps the headings, line breaks and lists you wrote, as the `iwe` CLI does, and setup moves out of your way into the conversation panel. The shortcuts bar now tells you how typing starts and ends, a save or a delete that fails says so instead of losing your work, and the browser editor gains a command palette, a sidebar menu and a toolbar like the Mac app's.
+
+**Footnotes.** A reference is drawn as a small raised label and its definition stands beside its label. Type `[^1]: ` at the start of a line to begin one.
+
+**Your notes keep the shape you gave them.** Heading levels, hard line breaks, quotes in lists and list items that start with a quote or a table stay as the file has them, as in the `iwe` CLI. A saved note has a backslash only where leaving it out would change the meaning. Set `normalize_header_levels = true` under `[markdown.formatting]` to have heading levels evened out as before.
+
+**Setup without the card, shortcuts that guide you.** Opening a folder no longer covers it with a setup card: the conversation panel offers Set Up above the prompt. The shortcuts bar is on by default and says how typing starts and ends ("Enter to type", "Esc to stop typing"). ⌥↩ turns selected text into a link.
+
 ## 1.25.1 - 2026-12-13
 
 This release adds Modern, a keymap that puts the cursor on whole blocks and drives it with the arrows and ⌘ shortcuts instead of letter commands, and makes it the starting point for new installs. iWe also takes much better care of your notes: it never removes or overwrites a file nothing asked it to change, sends deleted notes to the Trash, and asks before treating a mass disappearance as deletions. Undo now steps back one real change at a time, and edits made while a save, a reload or the agent is writing are kept.
