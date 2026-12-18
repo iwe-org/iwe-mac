@@ -1,5 +1,13 @@
 # iWe for Mac Changelog
 
+## 1.27.0 - 2026-12-18
+
+In this release the keyboard shortcuts popup is one `?` away on every editor, an unsaved edit survives another app changing a different note while auto-save is off, and a Claude Code conversation finds the MCP servers you signed in to. With usage data off, error and crash reports no longer carry the identifier stored on your Mac. The browser editor gets the Mac app's agent panel, opens read-only on a phone, and lets every signed-in account try the agent.
+
+**Shortcuts one click away.** The shortcuts bar ends with a `?` button that opens the keyboard shortcuts popup, and `?` on a block cursor opens it in the browser editor too. It lists the shortcuts of the keys you use, Modern or Vim, and typing filters them.
+
+**Your unsaved edits stay put.** With auto-save off, an edit you have not saved, or one you kept with Don't Save at the last quit, no longer gives way with "changed outside iWe" when another app changes a different note.
+
 ## 1.26.0 - 2026-12-17
 
 In this release footnotes are kept and drawn, a note keeps the headings, line breaks and lists you wrote, as the `iwe` CLI does, and setup moves out of your way into the conversation panel. The shortcuts bar now tells you how typing starts and ends, a save or a delete that fails says so instead of losing your work, and the browser editor gains a command palette, a sidebar menu and a toolbar like the Mac app's.
