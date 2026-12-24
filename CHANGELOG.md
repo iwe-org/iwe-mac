@@ -1,5 +1,13 @@
 # iWe for Mac Changelog
 
+## 1.29.0 - 2026-12-24
+
+You can now sign in to your iWe account in the Mac app. The iWe agent then works without an API key, and the workspaces you keep on iwe.md are listed in the app, ready to download.
+
+**Use the iWe agent without an API key.** Just sign in to your free iWe account and it's ready to use. For now, the account comes with a monthly amount of agent use at no cost, which may change, and Settings shows how much you've used. Your own agents, API keys and local models work as before.
+
+**Your online workspaces, in the app.** The workspace switcher lists the workspaces your account has on iwe.md. Choose one to download it into a new folder and keep the two in sync, or to open the folder it already has on this Mac.
+
 ## 1.28.1 - 2026-12-23
 
 You can now ask the built-in iWe agent to help with your notes, using a model of your choice, and keep writing while it works. You can also keep a workspace on your Mac in sync with iwe.md. The web editor gains dark mode, an app for each workspace, a clearer view of what you're about to publish, and works on a phone.
