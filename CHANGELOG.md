@@ -1,5 +1,17 @@
 # iWe for Mac Changelog
 
+## 1.28.1 - 2026-12-23
+
+You can now ask the built-in iWe agent to help with your notes, using a model of your choice, and keep writing while it works. You can also keep a workspace on your Mac in sync with iwe.md. The web editor gains dark mode, an app for each workspace, a clearer view of what you're about to publish, and works on a phone.
+
+**Meet the iWe agent.** The iWe agent is an assistant built into the app. Ask it to find a note, summarize your reading or reorganize a draft. You can follow along as it edits your notes, without installing a separate agent.
+
+**Bring your own model.** Connect to Anthropic, OpenAI or OpenRouter, run a model on your Mac with Ollama, or use an OpenAI-compatible server such as LM Studio. To get started, open Settings ▸ Agent and add a connection or choose Find Ollama on This Mac.
+
+**Sync your notes with iwe.md.** Sync is opt-in. You can keep working locally on your Mac just as before. If you link a folder to iwe.md, your notes are stored in a database of their own, one per workspace, isolated from every other workspace. You can stop syncing at any time from your Mac or your account page.
+
+**Write while the agent works.** Only the paragraph the agent is writing into is locked; the rest of the note is yours, and what you type is saved the whole time. Undo takes back your own edits and leaves the agent's, or stops the agent when its edit is the newest.
+
 ## 1.27.0 - 2026-12-18
 
 In this release the keyboard shortcuts popup is one `?` away on every editor, an unsaved edit survives another app changing a different note while auto-save is off, and a Claude Code conversation finds the MCP servers you signed in to. With usage data off, error and crash reports no longer carry the identifier stored on your Mac. The browser editor gets the Mac app's agent panel, opens read-only on a phone, and lets every signed-in account try the agent.
