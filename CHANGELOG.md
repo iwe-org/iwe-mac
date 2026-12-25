@@ -1,5 +1,11 @@
 # iWe for Mac Changelog
 
+## 1.30.0 - 2026-12-25
+
+Signing in to the iWe agent and linking a folder to iwe.md are easier, and your online workspaces can have names of their own.
+
+**Easier sign-in and linking.** If you're signed out, choosing the iWe agent now offers the sign-in instead of saying that iWe isn't installed. If you change your mind while linking a folder to iwe.md, you can cancel while the sign-in is open in the browser.
+
 ## 1.29.0 - 2026-12-24
 
 You can now sign in to your iWe account in the Mac app. The iWe agent then works without an API key, and the workspaces you keep on iwe.md are listed in the app, ready to download.
