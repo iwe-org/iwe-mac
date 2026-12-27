@@ -1,5 +1,19 @@
 # iWe for Mac Changelog
 
+## 1.31.0 - 2026-12-27
+
+A note you have open on your Mac and in a browser now updates as you type, and the agent can work in it beside you.
+
+**Edit a note live.** Open the same note on your Mac and in a browser, and what you type in one shows up in the other as you type. Your cursor and selection stay where they are, and undo takes back only your own edits. It works in folders linked to iwe.md, with automatic saving on.
+
+**Write alongside the agent.** The agent on your Mac can edit a note while you're typing in it. If you both change the same words, yours stay, and the agent's are kept in **Replaced text**.
+
+**The agent sees your latest words.** If a paragraph changed after the agent read it, the agent has to look at the new text before it can edit that paragraph.
+
+**One request, several notes.** The agent can go back and forth between notes without opening each one first, and create a note together with its text in one step. Your view moves along only while you follow the agent.
+
+**Connect your own agent to iwe.md.** Give Claude Code or another agent access to an online workspace. You choose whether it may only read or also edit, and you can disconnect it on your account page.
+
 ## 1.30.0 - 2026-12-25
 
 Signing in to the iWe agent and linking a folder to iwe.md are easier, and your online workspaces can have names of their own.
