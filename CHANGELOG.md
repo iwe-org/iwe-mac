@@ -1,5 +1,15 @@
 # iWe for Mac Changelog
 
+## 1.31.1 - 2026-12-27
+
+Formatting now looks right while you type, and a few fixes for the agent panel and copying.
+
+**Formatting that keeps up with you.** Text you type in a bold, italic, struck-through or code word looks styled right away. Keep typing at the end of the word and the letters join it. Type a space and you're back to plain text. It works in tables too.
+
+**The agent's reply comes back into view.** The agent panel opens again when a run that edited a note ends, and each **Read** row names the note that was read.
+
+**Copy a comment.** Copying only a comment gives other apps its text, where it used to empty the clipboard.
+
 ## 1.31.0 - 2026-12-27
 
 A note you have open on your Mac and in a browser now updates as you type, and the agent can work in it beside you.
