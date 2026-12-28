@@ -14,7 +14,7 @@ iWe is native SwiftUI, no Electron, built on the same Rust engine as the open-so
 
 [Video](https://iwe.md/app/?ref=mac-readme-video#videos) · [Features](#features) · [Install](#install) · [Main repository](https://github.com/iwe-org/iwe) · [iwe.md/app](https://iwe.md/app/?ref=mac-readme-header)
 
-<a href="https://iwe.md/app/?ref=mac-readme-shot"><img src="https://iwe.md/images/app/GH-screen-1.1.png" alt="A Backlog note in iWe for Mac with charts of tasks by stage, priority and month above lists of linked tasks" width="820"></a>
+<a href="https://iwe.md/app/?ref=mac-readme-shot"><img src="https://iwe.md/images/app/GH-screen-1.1.png?v=1.31.0" alt="A Backlog note in iWe for Mac with charts of tasks by stage, priority and month above lists of linked tasks" width="820"></a>
 
 **[Watch Claude edit a note →](https://iwe.md/app/?ref=mac-readme-video#videos)** (10 seconds)
 
@@ -40,7 +40,7 @@ iWe is native SwiftUI, no Electron, built on the same Rust engine as the open-so
 
 ### Charts that follow your notes
 
-<img src="https://iwe.md/images/app/GH-screen-2.png" alt="A Features note with a live chart of features by stage above a list of linked notes" width="820">
+<img src="https://iwe.md/images/app/GH-screen-2.png?v=1.31.0" alt="A Features note with a live chart of features by stage above a list of linked notes" width="820">
 
 - **Built from your notes.** A chart block reads the properties of your notes, such as the stage of every bug, or a CSV or JSON file in the folder.
 - **Always current.** Change a property on one note and the bars move right away.
@@ -62,7 +62,7 @@ iWe is native SwiftUI, no Electron, built on the same Rust engine as the open-so
 
 ### Search and query
 
-<img src="https://iwe.md/images/app/GH-screen-4.png" alt="A feature note with its release, stage and test files shown as property chips above the title" width="820">
+<img src="https://iwe.md/images/app/GH-screen-4.png?v=1.31.0" alt="A feature note with its release, stage and test files shown as property chips above the title" width="820">
 
 - **Full-text search** across every note, with no setup and no import.
 - **Properties as chips.** Frontmatter shows as chips above the title, each with its own control, checked against the schemas you define.
