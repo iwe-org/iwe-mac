@@ -9,7 +9,6 @@ iWe is native SwiftUI, no Electron, built on the same Rust engine as the open-so
 **[Download iWe.dmg →](https://github.com/iwe-org/iwe-mac/releases/latest/download/iWe.dmg)** · free · Apple silicon, macOS 15 or later · no account needed
 
 [![Latest release](https://img.shields.io/github/v/release/iwe-org/iwe-mac?label=release)](https://github.com/iwe-org/iwe-mac/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/iwe-org/iwe-mac/total)](https://github.com/iwe-org/iwe-mac/releases)
 [![macOS 15+](https://img.shields.io/badge/macOS-15%2B-blue)](https://iwe.md/app/?ref=mac-readme-badge)
 
 [Video](https://iwe.md/app/?ref=mac-readme-video#videos) · [Features](#features) · [Install](#install) · [Main repository](https://github.com/iwe-org/iwe) · [iwe.md/app](https://iwe.md/app/?ref=mac-readme-header)
