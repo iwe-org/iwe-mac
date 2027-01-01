@@ -1,5 +1,21 @@
 # iWe for Mac Changelog
 
+## 1.32.0 - 2027-01-01
+
+The agent works in a pane of its own inside the conversation, and your own page stays where you left it.
+
+**The agent has its own page.** Notes, web pages and PDFs the agent opens for its work appear in a pane inside the conversation. They no longer replace the page you have open or enter your Back and Forward history.
+
+**Pin it and use it.** Pin the agent's pane to keep it in view while the replies scroll under it. You can click, type and sign in on a pinned web page, and go Back and Forward.
+
+**Hand a web page over, both ways.** **Move to Conversation** gives the agent the web page you have open. **Take Control** moves the agent's page into your tab. The page keeps its scroll, your sign-in and what you typed. This needs macOS 26.
+
+**More room for the conversation.** Maximize the agent, and the conversation takes the whole window beside the sidebar.
+
+**You decide how often agents ask.** Choose **Careful**, **Balanced** or **Relaxed** in Settings ▸ Browser. After reading something on the web, the agent normally asks before it sends, types or submits anything, and the card shows exactly what will be sent.
+
+**Safer saving.** When a note can't be saved, iWe names it and says if its file was changed outside the app. Notes in a folder iWe can't read are no longer taken for deleted.
+
 ## 1.31.1 - 2026-12-27
 
 Formatting now looks right while you type, and a few fixes for the agent panel and copying.
