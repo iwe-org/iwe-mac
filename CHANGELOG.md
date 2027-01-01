@@ -1,5 +1,11 @@
 # iWe for Mac Changelog
 
+## 1.33.0 - 2027-01-01
+
+The agent is faster and more reliable on web pages.
+
+**The agent is better and faster at using web pages.** It sees what changed after each click, so it takes fewer steps and uses fewer tokens. It reads long pages to the end, waits for results to appear, and can use menus that open on hover and fields that suggest as you type.
+
 ## 1.32.0 - 2027-01-01
 
 The agent works in a pane of its own inside the conversation, and your own page stays where you left it.
